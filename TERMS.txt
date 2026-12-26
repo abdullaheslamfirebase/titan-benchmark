@@ -1,0 +1,198 @@
+﻿TITAN Benchmark 1.0
+© 2026 Abdullah Islam Gaber
+
+============================================================
+English - Terms of use
+============================================================
+
+Your license
+TITAN is free for everyone, at home and at work. You may use it on all your computers.
+
+Sharing
+You may share the original TITAN file free of charge and unchanged. You may not sell it, rent it or publish a modified copy without written permission from the author.
+
+Heavy tests
+Heavy tests run the computer at its limit. It may freeze or restart, and unsaved work may be lost. Save your work and back up important files first. Run TITAN only on a computer that you own or may use. Do not run it on a server, a medical device or any computer that people depend on.
+
+Your responsibility
+You use TITAN at your own risk. As far as the law allows, the author is not liable for damage or lost data. Rights that the law gives you stay unchanged.
+
+Results
+Scores and certificates are estimates. They are not an official certification.
+
+Privacy
+TITAN collects no data and sends nothing. Results and settings stay on this computer.
+
+Included library
+TITAN includes the library System.Numerics.Vectors from Microsoft. It has its own license (MIT). You can read the full text inside the TITAN program, on the page “About” under “Included library”, and in the file THIRD-PARTY-NOTICES.txt.
+
+Independence and contact
+TITAN Benchmark is an independent program by Abdullah Islam Gaber. It is not affiliated with Intel, AMD, NVIDIA or Microsoft. Company and product names belong to their owners. For questions or permission, write to abdullaheslamfirebase@gmail.com.
+
+============================================================
+العربية - شروط الاستخدام
+============================================================
+
+حقك في الاستخدام
+TITAN مجاني للجميع، في البيت وفي العمل. يمكنك استخدامه على كل أجهزتك.
+
+المشاركة
+يمكنك مشاركة ملف TITAN الأصلي مجانًا ودون تعديل. لا يجوز بيعه أو تأجيره أو نشر نسخة معدلة منه دون إذن مكتوب من صاحب البرنامج.
+
+الاختبارات الثقيلة
+الاختبارات الثقيلة تشغّل الجهاز بأقصى طاقته. قد يتجمد أو يعيد التشغيل، وقد يضيع العمل غير المحفوظ. احفظ عملك وانسخ ملفاتك المهمة أولًا. شغّل TITAN فقط على جهاز تملكه أو لديك إذن باستخدامه. لا تشغّله على خادم أو جهاز طبي أو أي جهاز يعتمد عليه الناس.
+
+مسؤوليتك
+تستخدم TITAN على مسؤوليتك. في حدود ما يسمح به القانون، لا يتحمل صاحب البرنامج مسؤولية الأضرار أو فقدان البيانات. تبقى حقوقك التي يمنحها لك القانون كما هي.
+
+النتائج
+النقاط والشهادات تقديرية، وليست اعتمادًا رسميًا.
+
+الخصوصية
+لا يجمع TITAN أي بيانات ولا يرسل شيئًا. تبقى النتائج والإعدادات على هذا الجهاز.
+
+المكتبة المضمنة
+يتضمن TITAN مكتبة System.Numerics.Vectors من Microsoft، ولها ترخيص خاص بها (MIT). تجد نصه الكامل داخل برنامج TITAN في صفحة «حول البرنامج» تحت عنوان «المكتبة المضمنة»، وفي ملف THIRD-PARTY-NOTICES.txt.
+
+الاستقلالية والتواصل
+TITAN Benchmark برنامج مستقل من Abdullah Islam Gaber، ولا يرتبط بشركات Intel أو AMD أو NVIDIA أو Microsoft. أسماء الشركات والمنتجات ملك لأصحابها. للأسئلة أو طلب الإذن، اكتب إلى abdullaheslamfirebase@gmail.com.
+
+============================================================
+اردو - استعمال کی شرائط
+============================================================
+
+آپ کا لائسنس
+TITAN سب کے لیے مفت ہے، گھر پر بھی اور کام پر بھی۔ آپ اسے اپنے تمام کمپیوٹروں پر استعمال کر سکتے ہیں۔
+
+دوسروں کو دینا
+آپ TITAN کی اصل فائل مفت اور بغیر تبدیلی کے دوسروں کو دے سکتے ہیں۔ مصنف کی تحریری اجازت کے بغیر اسے بیچنا، کرائے پر دینا یا اس کی تبدیل شدہ کاپی شائع کرنا منع ہے۔
+
+بھاری ٹیسٹ
+بھاری ٹیسٹ کمپیوٹر کو آخری حد تک چلاتے ہیں۔ وہ رک سکتا ہے یا دوبارہ شروع ہو سکتا ہے، اور غیر محفوظ کام ضائع ہو سکتا ہے۔ پہلے اپنا کام محفوظ کریں اور اہم فائلوں کی کاپی بنا لیں۔ TITAN صرف اس کمپیوٹر پر چلائیں جو آپ کا ہو یا جسے استعمال کرنے کی آپ کو اجازت ہو۔ اسے سرور، طبی آلے یا کسی ایسے کمپیوٹر پر نہ چلائیں جس پر لوگ انحصار کرتے ہوں۔
+
+آپ کی ذمہ داری
+آپ TITAN اپنی ذمہ داری پر استعمال کرتے ہیں۔ قانون کی اجازت کی حد تک مصنف نقصان یا ڈیٹا ضائع ہونے کا ذمہ دار نہیں۔ قانون کے دیے ہوئے آپ کے حقوق برقرار رہتے ہیں۔
+
+نتائج
+اسکور اور سرٹیفکیٹ اندازے ہیں، سرکاری سند نہیں۔
+
+رازداری
+TITAN کوئی ڈیٹا جمع نہیں کرتا اور کچھ نہیں بھیجتا۔ نتائج اور ترتیبات اسی کمپیوٹر پر رہتے ہیں۔
+
+شامل لائبریری
+TITAN میں Microsoft کی System.Numerics.Vectors لائبریری شامل ہے۔ اس کا اپنا لائسنس (MIT) ہے۔ اس کا پورا متن TITAN پروگرام کے اندر صفحہ «پروگرام کے بارے میں» پر «شامل لائبریری» کے عنوان کے نیچے اور فائل THIRD-PARTY-NOTICES.txt میں ہے۔
+
+آزاد حیثیت اور رابطہ
+TITAN Benchmark، Abdullah Islam Gaber کا ایک آزاد پروگرام ہے۔ اس کا Intel، AMD، NVIDIA یا Microsoft سے کوئی تعلق نہیں۔ کمپنیوں اور مصنوعات کے نام ان کے مالکان کی ملکیت ہیں۔ سوال یا اجازت کے لیے اس پتے پر لکھیں: abdullaheslamfirebase@gmail.com
+
+============================================================
+Español - Condiciones de uso
+============================================================
+
+Tu licencia
+TITAN es gratuito para todos, en casa y en el trabajo. Puedes usarlo en todos tus equipos.
+
+Compartir
+Puedes compartir el archivo original de TITAN gratis y sin cambios. No puedes venderlo, alquilarlo ni publicar una copia modificada sin permiso escrito del autor.
+
+Pruebas pesadas
+Las pruebas pesadas llevan el equipo al límite. Puede bloquearse o reiniciarse, y puedes perder el trabajo no guardado. Guarda antes tu trabajo y haz una copia de tus archivos importantes. Usa TITAN solo en un equipo tuyo o que tengas permiso para usar. No lo uses en un servidor, un aparato médico ni en ningún equipo del que dependan otras personas.
+
+Tu responsabilidad
+Usas TITAN bajo tu responsabilidad. Hasta donde permita la ley, el autor no responde de daños ni de pérdida de datos. Los derechos que te da la ley no cambian.
+
+Resultados
+Las puntuaciones y los certificados son estimaciones. No son una certificación oficial.
+
+Privacidad
+TITAN no recoge datos ni envía nada. Los resultados y los ajustes se quedan en este equipo.
+
+Biblioteca incluida
+TITAN incluye la biblioteca System.Numerics.Vectors de Microsoft. Tiene su propia licencia (MIT). El texto completo está dentro del programa TITAN, en la página «Acerca de», en «Biblioteca incluida», y en el archivo THIRD-PARTY-NOTICES.txt.
+
+Independencia y contacto
+TITAN Benchmark es un programa independiente de Abdullah Islam Gaber. No está vinculado a Intel, AMD, NVIDIA ni Microsoft. Los nombres de empresas y productos pertenecen a sus propietarios. Para preguntas o permisos, escribe a abdullaheslamfirebase@gmail.com.
+
+============================================================
+Français - Conditions d'utilisation
+============================================================
+
+Votre licence
+TITAN est gratuit pour tous, à la maison comme au travail. Vous pouvez l'utiliser sur tous vos ordinateurs.
+
+Partage
+Vous pouvez partager le fichier original de TITAN gratuitement et sans modification. Il est interdit de le vendre, de le louer ou de publier une copie modifiée sans l'autorisation écrite de l'auteur.
+
+Tests lourds
+Les tests lourds poussent l'ordinateur à sa limite. Il peut se figer ou redémarrer, et le travail non enregistré peut être perdu. Enregistrez d'abord votre travail et sauvegardez vos fichiers importants. Utilisez TITAN uniquement sur un ordinateur qui vous appartient ou que vous avez le droit d'utiliser. Ne l'utilisez pas sur un serveur, un appareil médical ou un ordinateur dont d'autres personnes dépendent.
+
+Votre responsabilité
+Vous utilisez TITAN à vos risques. Dans les limites de la loi, l'auteur n'est pas responsable des dommages ou des pertes de données. Vos droits légaux restent inchangés.
+
+Résultats
+Les scores et les certificats sont des estimations. Ils ne sont pas une certification officielle.
+
+Confidentialité
+TITAN ne collecte aucune donnée et n'envoie rien. Les résultats et les réglages restent sur cet ordinateur.
+
+Bibliothèque incluse
+TITAN contient la bibliothèque System.Numerics.Vectors de Microsoft. Elle a sa propre licence (MIT). Le texte complet se trouve dans le programme TITAN, à la page « À propos », sous « Bibliothèque incluse », et dans le fichier THIRD-PARTY-NOTICES.txt.
+
+Indépendance et contact
+TITAN Benchmark est un programme indépendant d'Abdullah Islam Gaber. Il n'est pas lié à Intel, AMD, NVIDIA ou Microsoft. Les noms de sociétés et de produits appartiennent à leurs propriétaires. Pour une question ou une autorisation, écrivez à abdullaheslamfirebase@gmail.com.
+
+============================================================
+Deutsch - Nutzungsbedingungen
+============================================================
+
+Ihre Lizenz
+TITAN ist für alle kostenlos, privat und bei der Arbeit. Sie dürfen es auf allen Ihren Computern nutzen.
+
+Weitergabe
+Sie dürfen die Originaldatei von TITAN kostenlos und unverändert weitergeben. Ohne schriftliche Erlaubnis des Autors dürfen Sie sie nicht verkaufen, vermieten oder verändert veröffentlichen.
+
+Schwere Tests
+Schwere Tests belasten den Computer bis ans Limit. Er kann einfrieren oder neu starten, und nicht gespeicherte Arbeit kann verloren gehen. Speichern Sie vorher Ihre Arbeit und sichern Sie wichtige Dateien. Nutzen Sie TITAN nur auf einem Computer, der Ihnen gehört oder den Sie benutzen dürfen. Nutzen Sie es nicht auf einem Server, einem medizinischen Gerät oder einem Computer, auf den andere Menschen angewiesen sind.
+
+Ihre Verantwortung
+Sie nutzen TITAN auf eigenes Risiko. Soweit das Gesetz es erlaubt, haftet der Autor nicht für Schäden oder Datenverlust. Ihre gesetzlichen Rechte bleiben unberührt.
+
+Ergebnisse
+Punkte und Zertifikate sind Schätzwerte. Sie sind keine offizielle Zertifizierung.
+
+Datenschutz
+TITAN sammelt keine Daten und sendet nichts. Ergebnisse und Einstellungen bleiben auf diesem Computer.
+
+Enthaltene Bibliothek
+TITAN enthält die Bibliothek System.Numerics.Vectors von Microsoft. Sie hat eine eigene Lizenz (MIT). Den ganzen Text finden Sie im Programm TITAN auf der Seite „Info“ unter „Enthaltene Bibliothek“ und in der Datei THIRD-PARTY-NOTICES.txt.
+
+Unabhängigkeit und Kontakt
+TITAN Benchmark ist ein unabhängiges Programm von Abdullah Islam Gaber. Es steht in keiner Verbindung zu Intel, AMD, NVIDIA oder Microsoft. Firmen- und Produktnamen gehören ihren Inhabern. Für Fragen oder eine Erlaubnis schreiben Sie an abdullaheslamfirebase@gmail.com.
+
+============================================================
+System.Numerics.Vectors (Microsoft)
+============================================================
+
+The MIT License (MIT)
+
+Copyright (c) .NET Foundation and Contributors
+
+All rights reserved.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
