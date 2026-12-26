@@ -14,8 +14,8 @@ Needs a 64-bit Intel or AMD processor and a desktop.
 SHA-256:
 
 ```
-9f2999f3bef70f76514ccb9f5ab18f0de6e8b1c284104e42a212c4684b783fa7  titan-benchmark_1.0_amd64.deb
-2a721cdc6ce34286f15e5012f5cb48435659a5d640547c6cdcc7916cf064b817  TITAN-linux-x64.tar.gz
+ae58488b39969b46d5c0c6feec9c28404cbd0b8647ac600fe79f98a30f57f696  titan-benchmark_1.0_amd64.deb
+df114779bd0c14fe331ce090d577adffab57d29b73669866aa771f021c5ee4e5  TITAN-linux-x64.tar.gz
 ```
 
 Heavy tests run the computer at its limit. Save your work first. Read the [terms of use](TERMS.txt) and the [licenses of the included software](THIRD-PARTY-NOTICES.txt).
