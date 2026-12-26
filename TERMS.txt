@@ -12,7 +12,7 @@ Sharing
 You may share the original TITAN file free of charge and unchanged. You may not sell it, rent it or publish a modified copy without written permission from the author.
 
 Heavy tests
-Heavy tests run the computer at its limit. It may freeze, shut down or restart, the system may close other programs, and unsaved work may be lost. A computer with a hidden fault or weak cooling may be damaged. Save your work and back up important files first. Run TITAN only on a computer that you own or may use. Do not run it on a server, a medical device or any computer that people depend on.
+Heavy tests run the computer at its limit. It may freeze, shut down or restart, the system may close other programs, and unsaved work may be lost. A computer with a hidden fault or weak cooling may be damaged. Some tests also write a temporary file to the drive. Writing uses up a small part of the life of an SSD. Save your work and back up important files first. Run TITAN only on a computer that you own or may use. Do not run it on a server, a medical device or any computer that people depend on.
 
 Your responsibility
 TITAN is free and comes without a guarantee. You use it at your own risk. The author is not liable for damage or lost data. This does not apply to intent, gross negligence, injury to people or any other case in which the law does not allow liability to be excluded. Your legal rights stay unchanged.
@@ -40,7 +40,7 @@ TITAN مجاني للجميع، في البيت وفي العمل. يمكنك ا
 يمكنك مشاركة ملف TITAN الأصلي مجانًا ودون تعديل. لا يجوز بيعه أو تأجيره أو نشر نسخة معدلة منه دون إذن مكتوب من صاحب البرنامج.
 
 الاختبارات الثقيلة
-الاختبارات الثقيلة تشغّل الجهاز بأقصى طاقته. قد يتجمد أو ينطفئ أو يعيد التشغيل، وقد يغلق النظام برامج أخرى، وقد يضيع العمل غير المحفوظ. وقد يتضرر جهاز فيه عطل خفي أو تبريده ضعيف. احفظ عملك وانسخ ملفاتك المهمة أولًا. شغّل TITAN فقط على جهاز تملكه أو لديك إذن باستخدامه. لا تشغّله على خادم أو جهاز طبي أو أي جهاز يعتمد عليه الناس.
+الاختبارات الثقيلة تشغّل الجهاز بأقصى طاقته. قد يتجمد أو ينطفئ أو يعيد التشغيل، وقد يغلق النظام برامج أخرى، وقد يضيع العمل غير المحفوظ. وقد يتضرر جهاز فيه عطل خفي أو تبريده ضعيف. بعض الاختبارات تكتب أيضًا ملفًا مؤقتًا على القرص. وتستهلك الكتابة جزءًا صغيرًا من عمر قرص SSD. احفظ عملك وانسخ ملفاتك المهمة أولًا. شغّل TITAN فقط على جهاز تملكه أو لديك إذن باستخدامه. لا تشغّله على خادم أو جهاز طبي أو أي جهاز يعتمد عليه الناس.
 
 مسؤوليتك
 TITAN مجاني ويُقدَّم دون ضمان، وتستخدمه على مسؤوليتك. لا يتحمل صاحب البرنامج مسؤولية الأضرار أو فقدان البيانات. لا يسري ذلك على التعمد أو الإهمال الجسيم أو إصابة الأشخاص، ولا على أي حالة أخرى لا يسمح القانون باستبعاد المسؤولية فيها. تبقى حقوقك القانونية كما هي.
@@ -68,7 +68,7 @@ TITAN سب کے لیے مفت ہے، گھر پر بھی اور کام پر بھ�
 آپ TITAN کی اصل فائل مفت اور بغیر تبدیلی کے دوسروں کو دے سکتے ہیں۔ مصنف کی تحریری اجازت کے بغیر اسے بیچنا، کرائے پر دینا یا اس کی تبدیل شدہ کاپی شائع کرنا منع ہے۔
 
 بھاری ٹیسٹ
-بھاری ٹیسٹ کمپیوٹر کو آخری حد تک چلاتے ہیں۔ وہ رک سکتا ہے، بند ہو سکتا ہے یا دوبارہ شروع ہو سکتا ہے، سسٹم دوسرے پروگرام بند کر سکتا ہے، اور غیر محفوظ کام ضائع ہو سکتا ہے۔ جس کمپیوٹر میں چھپی ہوئی خرابی ہو یا جس کی کولنگ کمزور ہو، اسے نقصان پہنچ سکتا ہے۔ پہلے اپنا کام محفوظ کریں اور اہم فائلوں کی کاپی بنا لیں۔ TITAN صرف اس کمپیوٹر پر چلائیں جو آپ کا ہو یا جسے استعمال کرنے کی آپ کو اجازت ہو۔ اسے سرور، طبی آلے یا کسی ایسے کمپیوٹر پر نہ چلائیں جس پر لوگ انحصار کرتے ہوں۔
+بھاری ٹیسٹ کمپیوٹر کو آخری حد تک چلاتے ہیں۔ وہ رک سکتا ہے، بند ہو سکتا ہے یا دوبارہ شروع ہو سکتا ہے، سسٹم دوسرے پروگرام بند کر سکتا ہے، اور غیر محفوظ کام ضائع ہو سکتا ہے۔ جس کمپیوٹر میں چھپی ہوئی خرابی ہو یا جس کی کولنگ کمزور ہو، اسے نقصان پہنچ سکتا ہے۔ کچھ ٹیسٹ ڈرائیو پر ایک عارضی فائل بھی لکھتے ہیں۔ لکھنے سے SSD کی عمر کا تھوڑا سا حصہ خرچ ہوتا ہے۔ پہلے اپنا کام محفوظ کریں اور اہم فائلوں کی کاپی بنا لیں۔ TITAN صرف اس کمپیوٹر پر چلائیں جو آپ کا ہو یا جسے استعمال کرنے کی آپ کو اجازت ہو۔ اسے سرور، طبی آلے یا کسی ایسے کمپیوٹر پر نہ چلائیں جس پر لوگ انحصار کرتے ہوں۔
 
 آپ کی ذمہ داری
 TITAN مفت ہے اور بغیر ضمانت کے دیا جاتا ہے۔ آپ اسے اپنی ذمہ داری پر استعمال کرتے ہیں۔ مصنف نقصان یا ڈیٹا ضائع ہونے کا ذمہ دار نہیں۔ یہ بات جان بوجھ کر کیے گئے عمل، سنگین غفلت، لوگوں کو چوٹ لگنے یا ایسی کسی بھی صورت پر لاگو نہیں ہوتی جس میں قانون ذمہ داری ختم کرنے کی اجازت نہیں دیتا۔ آپ کے قانونی حقوق برقرار رہتے ہیں۔
@@ -96,7 +96,7 @@ Compartir
 Puedes compartir el archivo original de TITAN gratis y sin cambios. No puedes venderlo, alquilarlo ni publicar una copia modificada sin permiso escrito del autor.
 
 Pruebas pesadas
-Las pruebas pesadas llevan el equipo al límite. Puede bloquearse, apagarse o reiniciarse, el sistema puede cerrar otros programas y puedes perder el trabajo no guardado. Un equipo con un fallo oculto o mala refrigeración puede dañarse. Guarda antes tu trabajo y haz una copia de tus archivos importantes. Usa TITAN solo en un equipo tuyo o que tengas permiso para usar. No lo uses en un servidor, un aparato médico ni en ningún equipo del que dependan otras personas.
+Las pruebas pesadas llevan el equipo al límite. Puede bloquearse, apagarse o reiniciarse, el sistema puede cerrar otros programas y puedes perder el trabajo no guardado. Un equipo con un fallo oculto o mala refrigeración puede dañarse. Algunas pruebas también escriben un archivo temporal en la unidad. La escritura gasta una pequeña parte de la vida de un SSD. Guarda antes tu trabajo y haz una copia de tus archivos importantes. Usa TITAN solo en un equipo tuyo o que tengas permiso para usar. No lo uses en un servidor, un aparato médico ni en ningún equipo del que dependan otras personas.
 
 Tu responsabilidad
 TITAN es gratuito y se ofrece sin garantía. Lo usas bajo tu responsabilidad. El autor no responde de daños ni de pérdida de datos. Esto no se aplica en caso de dolo, negligencia grave, lesiones a personas ni en ningún otro caso en que la ley no permita excluir la responsabilidad. Tus derechos legales no cambian.
@@ -124,7 +124,7 @@ Partage
 Vous pouvez partager le fichier original de TITAN gratuitement et sans modification. Il est interdit de le vendre, de le louer ou de publier une copie modifiée sans l'autorisation écrite de l'auteur.
 
 Tests lourds
-Les tests lourds poussent l'ordinateur à sa limite. Il peut se figer, s'éteindre ou redémarrer, le système peut fermer d'autres programmes et le travail non enregistré peut être perdu. Un ordinateur qui a un défaut caché ou un mauvais refroidissement peut être endommagé. Enregistrez d'abord votre travail et sauvegardez vos fichiers importants. Utilisez TITAN uniquement sur un ordinateur qui vous appartient ou que vous avez le droit d'utiliser. Ne l'utilisez pas sur un serveur, un appareil médical ou un ordinateur dont d'autres personnes dépendent.
+Les tests lourds poussent l'ordinateur à sa limite. Il peut se figer, s'éteindre ou redémarrer, le système peut fermer d'autres programmes et le travail non enregistré peut être perdu. Un ordinateur qui a un défaut caché ou un mauvais refroidissement peut être endommagé. Certains tests écrivent aussi un fichier temporaire sur le disque. L'écriture use une petite partie de la durée de vie d'un SSD. Enregistrez d'abord votre travail et sauvegardez vos fichiers importants. Utilisez TITAN uniquement sur un ordinateur qui vous appartient ou que vous avez le droit d'utiliser. Ne l'utilisez pas sur un serveur, un appareil médical ou un ordinateur dont d'autres personnes dépendent.
 
 Votre responsabilité
 TITAN est gratuit et fourni sans garantie. Vous l'utilisez à vos risques. L'auteur n'est pas responsable des dommages ou des pertes de données. Cela ne s'applique pas en cas de faute intentionnelle, de faute lourde, de blessure de personnes, ni dans les autres cas où la loi interdit d'exclure la responsabilité. Vos droits légaux restent inchangés.
@@ -152,7 +152,7 @@ Weitergabe
 Sie dürfen die Originaldatei von TITAN kostenlos und unverändert weitergeben. Ohne schriftliche Erlaubnis des Autors dürfen Sie sie nicht verkaufen, vermieten oder verändert veröffentlichen.
 
 Schwere Tests
-Schwere Tests belasten den Computer bis ans Limit. Er kann einfrieren, ausgehen oder neu starten, das System kann andere Programme schließen, und nicht gespeicherte Arbeit kann verloren gehen. Ein Computer mit einem versteckten Defekt oder schwacher Kühlung kann beschädigt werden. Speichern Sie vorher Ihre Arbeit und sichern Sie wichtige Dateien. Nutzen Sie TITAN nur auf einem Computer, der Ihnen gehört oder den Sie benutzen dürfen. Nutzen Sie es nicht auf einem Server, einem medizinischen Gerät oder einem Computer, auf den andere Menschen angewiesen sind.
+Schwere Tests belasten den Computer bis ans Limit. Er kann einfrieren, ausgehen oder neu starten, das System kann andere Programme schließen, und nicht gespeicherte Arbeit kann verloren gehen. Ein Computer mit einem versteckten Defekt oder schwacher Kühlung kann beschädigt werden. Einige Tests schreiben auch eine temporäre Datei auf das Laufwerk. Das Schreiben verbraucht einen kleinen Teil der Lebensdauer einer SSD. Speichern Sie vorher Ihre Arbeit und sichern Sie wichtige Dateien. Nutzen Sie TITAN nur auf einem Computer, der Ihnen gehört oder den Sie benutzen dürfen. Nutzen Sie es nicht auf einem Server, einem medizinischen Gerät oder einem Computer, auf den andere Menschen angewiesen sind.
 
 Ihre Verantwortung
 TITAN ist kostenlos und wird ohne Garantie angeboten. Sie nutzen es auf eigenes Risiko. Der Autor haftet nicht für Schäden oder Datenverlust. Das gilt nicht bei Vorsatz, grober Fahrlässigkeit, Verletzung von Personen und in allen anderen Fällen, in denen das Gesetz einen Haftungsausschluss nicht erlaubt. Ihre gesetzlichen Rechte bleiben unberührt.
