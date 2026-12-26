@@ -6,8 +6,8 @@ Linux downloads for TITAN Benchmark 1.0, a free computer benchmark by Abdullah I
 
 | File | For |
 | --- | --- |
-| [titan-benchmark_1.0_amd64.deb](../../releases/download/v1.0/titan-benchmark_1.0_amd64.deb) | Ubuntu, Debian, Mint |
-| [TITAN-linux-x64.tar.gz](../../releases/download/v1.0/TITAN-linux-x64.tar.gz) | Other distributions: unpack it and open TITAN |
+| [titan-benchmark_1.0_amd64.deb](../../raw/main/titan-benchmark_1.0_amd64.deb) | Ubuntu, Debian, Mint |
+| [TITAN-linux-x64.tar.gz](../../raw/main/TITAN-linux-x64.tar.gz) | Other distributions: unpack it and open TITAN |
 
 Needs a 64-bit Intel or AMD processor and a desktop.
 
