@@ -1,8 +1,8 @@
 # TITAN Benchmark
 
-Linux downloads for TITAN Benchmark 1.0, a free computer benchmark by Abdullah Islam Gaber. This page holds only the finished packages, not the source code.
+Linux downloads for TITAN Benchmark 1.0, a free computer benchmark by Abdullah Islam Gaber. This page holds only the finished packages and the files of the website, not the source code.
 
-**Website and Windows version:** https://titan-benchmark.netlify.app
+**Website and Windows version:** https://abdullaheslamfirebase.github.io/titan-benchmark/
 
 | File | For |
 | --- | --- |
@@ -24,7 +24,7 @@ Heavy tests run the computer at its limit. The computer may freeze, shut down or
 
 <div dir="rtl">
 
-ملفات TITAN Benchmark 1.0 لنظام Linux، وهو برنامج مجاني لاختبار أداء الكمبيوتر من Abdullah Islam Gaber. تحتوي هذه الصفحة على الملفات الجاهزة فقط، دون الكود المصدري. نسخة Windows في [الموقع](https://titan-benchmark.netlify.app/ar).
+ملفات TITAN Benchmark 1.0 لنظام Linux، وهو برنامج مجاني لاختبار أداء الكمبيوتر من Abdullah Islam Gaber. تحتوي هذه الصفحة على الملفات الجاهزة وملفات الموقع فقط، دون الكود المصدري. نسخة Windows في [الموقع](https://abdullaheslamfirebase.github.io/titan-benchmark/ar.html).
 
 تشغّل الاختبارات الثقيلة الجهاز بأقصى طاقته. قد يتجمد أو ينطفئ أو يعيد التشغيل، وقد يؤدي عطل خفي أو تبريد ضعيف إلى ضرر. انسخ ملفاتك المهمة واحفظ عملك أولًا. اقرأ [شروط الاستخدام](TERMS.txt) و[تراخيص البرامج المضمّنة](THIRD-PARTY-NOTICES.txt).
 
