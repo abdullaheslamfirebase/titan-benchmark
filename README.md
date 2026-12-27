@@ -18,12 +18,14 @@ SHA-256:
 ddeb35c5fae5ab923db827f94577fd36a34db596072e966cf5e3aa2c09323282  TITAN-linux-x64.tar.gz
 ```
 
-Heavy tests run the computer at its limit. Save your work first. Read the [terms of use](TERMS.txt) and the [licenses of the included software](THIRD-PARTY-NOTICES.txt).
+Heavy tests run the computer at its limit. The computer may freeze, shut down or restart, and a hidden fault or weak cooling may lead to damage. Back up important files and save your work first. Read the [terms of use](TERMS.txt) and the [licenses of the included software](THIRD-PARTY-NOTICES.txt).
 
 ---
 
 <div dir="rtl">
 
 ملفات TITAN Benchmark 1.0 لنظام Linux، وهو برنامج مجاني لاختبار أداء الكمبيوتر من Abdullah Islam Gaber. تحتوي هذه الصفحة على الملفات الجاهزة فقط، دون الكود المصدري. نسخة Windows في [الموقع](https://titan-benchmark.netlify.app/ar).
+
+تشغّل الاختبارات الثقيلة الجهاز بأقصى طاقته. قد يتجمد أو ينطفئ أو يعيد التشغيل، وقد يؤدي عطل خفي أو تبريد ضعيف إلى ضرر. انسخ ملفاتك المهمة واحفظ عملك أولًا. اقرأ [شروط الاستخدام](TERMS.txt) و[تراخيص البرامج المضمّنة](THIRD-PARTY-NOTICES.txt).
 
 </div>
