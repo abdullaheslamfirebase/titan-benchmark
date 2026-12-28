@@ -1,10 +1,10 @@
 (function(){
   var $=function(s,r){return (r||document).querySelector(s)},all=function(s){return [].slice.call(document.querySelectorAll(s))};
-  // The visitor's own choice wins; otherwise the start page follows the language of the browser once.
+  // The site starts in English for everyone; only a language the visitor chose here before opens instead.
   var file={en:'index.html',ar:'ar.html',ur:'ur.html',es:'es.html',fr:'fr.html',de:'de.html'},page=document.documentElement.lang,saved=null;
   try{saved=localStorage.getItem('titan-lang')}catch(e){}
   var main=$('#levels');
-  if(page==='en'&&main&&!location.hash){var want=saved||(navigator.languages||[navigator.language||'']).map(function(l){return l.slice(0,2).toLowerCase()}).filter(function(l){return file[l]})[0];if(want&&want!=='en'&&file[want]){location.replace(file[want]);return}}
+  if(page==='en'&&main&&!location.hash){if(saved&&saved!=='en'&&file[saved]){location.replace(file[saved]);return}}
   all('a[hreflang]').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('titan-lang',a.hreflang)}catch(e){}})});
   var box=$('#lang');$('.lang').addEventListener('click',function(){box.showModal()});
   box.addEventListener('click',function(e){if(e.target===box)box.close()});
