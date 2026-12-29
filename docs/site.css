@@ -24,7 +24,7 @@ nav a:hover,nav a.on{color:var(--text)}nav a.on:after{content:"";position:absolu
 .mark{width:clamp(96px,15vh,136px)}.word{display:block;width:min(410px,72vw);margin:clamp(18px,3.5vh,34px) auto clamp(14px,2.4vh,24px)}
 h1{font-size:22px;font-weight:400;line-height:1.4}
 .lead{color:var(--muted);font-size:19px;margin:6px 0 28px;max-width:34em;text-wrap:balance}.hero .small{margin-top:14px}
-.ladder{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;width:min(760px,100%);margin-top:clamp(30px,6vh,60px);border-top:1px solid var(--line);padding-top:24px}
+.ladder{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;width:min(860px,100%);margin-top:clamp(30px,6vh,60px);border-top:1px solid var(--line);padding-top:24px}
 .ladder li{font-size:15px;color:var(--muted)}.ladder .medal{display:block;height:48px;margin:0 auto 8px}
 .medal{height:60px;overflow:visible;direction:ltr}.medal text{font:700 32px TitanType,"Segoe UI",sans-serif}
 main>section:not(.hero){padding-block:72px 16px}
@@ -32,7 +32,7 @@ h2{font-size:clamp(28px,4vw,40px);font-weight:700;line-height:1.3;text-wrap:bala
 h3{font-size:20px;font-weight:700;line-height:1.4}h4{font-size:17px;margin-bottom:8px}
 .card,.panels,.grp{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:24px}
 legend{font-size:19px;font-weight:700;padding:0;margin-bottom:12px}fieldset{margin-bottom:22px;min-width:0}
-.lvs{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}.lv,.tm{position:relative;cursor:pointer}
+.lvs{display:grid;grid-template-columns:repeat(7,1fr);gap:10px}.lv,.tm{position:relative;cursor:pointer}
 .lv{display:flex;flex-direction:column;gap:3px;background:var(--panel);border:2px solid var(--line);border-radius:12px;padding:16px;line-height:1.4}
 .lv .medal{height:44px;align-self:flex-start;margin-bottom:8px}.lv b{font-size:18px}
 .lv input,.tm input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
@@ -46,7 +46,7 @@ dl div{display:flex;justify-content:space-between;gap:16px;border-top:1px solid 
 .grp.wide ul{columns:5;column-gap:28px}.grp.wide li{break-inside:avoid}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}.two p,.ticks{margin-top:10px;color:var(--muted)}.hot{border-color:var(--accent)}
 .bars{display:grid;gap:18px}.bars div{display:grid;grid-template-columns:1fr auto;align-items:baseline}.bars b{font-size:26px;line-height:1.3}.bars i{grid-column:1/-1;height:10px;border-radius:5px;background:var(--line);position:relative;margin-top:6px}.bars i:after{content:"";position:absolute;inset-block:0;inset-inline-start:0;width:var(--w);border-radius:5px;background:var(--accent)}
-.aws{display:grid;grid-template-columns:repeat(7,1fr);gap:28px 16px}.aws li{display:flex;flex-direction:column;align-items:center;text-align:center;line-height:1.45}.aws .medal{height:92px;margin-bottom:10px}.aws small{font-size:14px}
+.aws{display:grid;grid-template-columns:repeat(8,1fr);gap:28px 16px}.aws li{display:flex;flex-direction:column;align-items:center;text-align:center;line-height:1.45}.aws .medal{height:92px;margin-bottom:10px}.aws small{font-size:14px}
 .ticks li{position:relative;padding-inline-start:28px;margin-top:8px;color:var(--text)}.ticks li:before{content:"";position:absolute;inset-inline-start:2px;top:.42em;width:7px;height:13px;border:solid var(--accent);border-width:0 3px 3px 0;transform:rotate(45deg)}.two .btn{margin-top:22px}
 details{border-top:1px solid var(--line)}details:last-of-type{border-bottom:1px solid var(--line)}#faq h2{margin-bottom:20px}summary{cursor:pointer;padding:16px 0;font-size:19px;font-weight:700}summary::marker{color:var(--accent)}details p{color:var(--muted);max-width:46em;padding-bottom:18px}
 .terms{margin-top:18px;color:var(--muted);max-width:50em}.terms p{margin-bottom:12px}
@@ -76,3 +76,5 @@ section a:not(.btn):not(.skip){color:var(--accent)}
 .hsh code{display:block;margin-top:6px;overflow-wrap:anywhere;font-size:12px}
 .solo{margin-top:12px}.solo h3{margin-bottom:8px}.solo p,.warn p{color:var(--muted)}
 .grp li{overflow-wrap:anywhere}.grp{min-width:0}@media(max-width:720px){.grp li,.grp h3{hyphens:auto;overflow-wrap:anywhere}}
+.lv em,.aws em,.solo em{font-style:normal;font-size:13px;font-weight:400;color:var(--accent)}.lv em,.aws em{display:block}.solo em{margin-inline-start:8px}
+.solo em{white-space:nowrap}
