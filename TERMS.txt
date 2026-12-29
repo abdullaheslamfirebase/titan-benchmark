@@ -12,7 +12,7 @@ Sharing
 You may share the original TITAN file free of charge and unchanged. You may not sell it, rent it or publish a modified copy without written permission from the author.
 
 Heavy tests
-Heavy tests run the computer at its limit. It may freeze, shut down or restart, the system may close other programs, and unsaved work may be lost. A computer with a hidden fault or weak cooling may be damaged. Some tests also write a temporary file to the drive. Writing uses up a small part of the life of an SSD. Save your work and back up important files first. Run TITAN only on a computer that you own or may use. Do not run it on a server, a medical device or any computer that people depend on.
+Heavy tests run the computer at its limit. It may freeze, shut down or restart, the system may close other programs, and unsaved work may be lost. A computer with a hidden fault or weak cooling may be damaged. Some tests also write a temporary file to the drive. Writing uses up a small part of the life of an SSD. The battery test wears the battery a little, and a worn or faulty battery may be damaged. Save your work and back up important files first. Run TITAN only on a computer that you own or may use. Do not run it on a server, a medical device or any computer that people depend on.
 
 Your responsibility
 TITAN is free and comes without a guarantee. You use it at your own risk. The author is not liable for damage or lost data. This does not apply to intent, gross negligence, injury to people or any other case in which the law does not allow liability to be excluded. Your legal rights stay unchanged.
@@ -24,7 +24,7 @@ Privacy
 TITAN reads information about this computer, such as its parts, load, battery, disk health, running programs and errors recorded by the system. It uses this only on this computer and sends nothing. Results and settings stay here until you delete them. A report or picture that you save and share shows the type of computer and the result. A report can also contain measured values, such as the condition of the disk and battery.
 
 Included libraries and fonts
-TITAN for Linux includes free libraries and fonts from other authors. They have their own licenses. You can read them inside the TITAN program, on the page “About” under “Included libraries and fonts”, and with all notices in the file THIRD-PARTY-NOTICES.txt.
+TITAN for Linux includes free libraries and fonts from other authors. They have their own licenses. For Arabic text it also includes the font Thmanyah Sans from Thmanyah Publishing and Distribution. This font has its own license and may only be used as a part of TITAN: you may not take it out or pass it on by itself. You can read more inside the TITAN program, on the page “About” under “Included libraries and fonts”, and with all notices in the file THIRD-PARTY-NOTICES.txt.
 
 Independence and contact
 TITAN Benchmark is an independent program by Abdullah Islam Gaber. It is not affiliated with Intel, AMD, NVIDIA or Microsoft. Company and product names belong to their owners. For questions or permission, write to abdullaheslamfirebase@gmail.com.
@@ -40,7 +40,7 @@ TITAN مجاني للجميع، في البيت وفي العمل. يمكنك ا
 يمكنك مشاركة ملف TITAN الأصلي مجانًا ودون تعديل. لا يجوز بيعه أو تأجيره أو نشر نسخة معدلة منه دون إذن مكتوب من صاحب البرنامج.
 
 الاختبارات الثقيلة
-الاختبارات الثقيلة تشغّل الجهاز بأقصى طاقته. قد يتجمد أو ينطفئ أو يعيد التشغيل، وقد يغلق النظام برامج أخرى، وقد يضيع العمل غير المحفوظ. وقد يتضرر جهاز فيه عطل خفي أو تبريده ضعيف. بعض الاختبارات تكتب أيضًا ملفًا مؤقتًا على القرص. وتستهلك الكتابة جزءًا صغيرًا من عمر قرص SSD. احفظ عملك وانسخ ملفاتك المهمة أولًا. شغّل TITAN فقط على جهاز تملكه أو لديك إذن باستخدامه. لا تشغّله على خادم أو جهاز طبي أو أي جهاز يعتمد عليه الناس.
+الاختبارات الثقيلة تشغّل الجهاز بأقصى طاقته. قد يتجمد أو ينطفئ أو يعيد التشغيل، وقد يغلق النظام برامج أخرى، وقد يضيع العمل غير المحفوظ. وقد يتضرر جهاز فيه عطل خفي أو تبريده ضعيف. بعض الاختبارات تكتب أيضًا ملفًا مؤقتًا على القرص. وتستهلك الكتابة جزءًا صغيرًا من عمر قرص SSD. ويستهلك اختبار البطارية جزءًا صغيرًا من عمر البطارية، وقد تتضرر بطارية مستهلكة أو فيها عطل. احفظ عملك وانسخ ملفاتك المهمة أولًا. شغّل TITAN فقط على جهاز تملكه أو لديك إذن باستخدامه. لا تشغّله على خادم أو جهاز طبي أو أي جهاز يعتمد عليه الناس.
 
 مسؤوليتك
 TITAN مجاني ويُقدَّم دون ضمان، وتستخدمه على مسؤوليتك. لا يتحمل صاحب البرنامج مسؤولية الأضرار أو فقدان البيانات. لا يسري ذلك على التعمد أو الإهمال الجسيم أو إصابة الأشخاص، ولا على أي حالة أخرى لا يسمح القانون باستبعاد المسؤولية فيها. تبقى حقوقك القانونية كما هي.
@@ -52,7 +52,7 @@ TITAN مجاني ويُقدَّم دون ضمان، وتستخدمه على مس
 يقرأ TITAN معلومات عن هذا الجهاز، مثل مكوناته والحمل عليه والبطارية وحالة القرص والبرامج العاملة والأخطاء التي سجلها النظام. يستخدمها على هذا الجهاز فقط ولا يرسل شيئًا. تبقى النتائج والإعدادات هنا حتى تحذفها. التقرير أو الصورة التي تحفظها وتشاركها تُظهر نوع الجهاز والنتيجة. وقد يحتوي التقرير أيضًا على قيم مقاسة، مثل حالة القرص والبطارية.
 
 المكتبات والخطوط المضمنة
-تتضمن نسخة Linux من TITAN مكتبات وخطوطًا حرة من مؤلفين آخرين، ولها تراخيص خاصة بها. تجد نصوصها داخل برنامج TITAN في صفحة «حول البرنامج» تحت عنوان «المكتبات والخطوط المضمنة»، ومعها كل الإشعارات في ملف THIRD-PARTY-NOTICES.txt.
+تتضمن نسخة Linux من TITAN مكتبات وخطوطًا حرة من مؤلفين آخرين، ولها تراخيص خاصة بها. وتتضمن أيضًا للنصوص العربية خط Thmanyah Sans من شركة ثمانية للنشر والتوزيع. لهذا الخط ترخيص خاص به، ولا يُستخدم إلا كجزء من TITAN، ولا يجوز لك استخراجه أو نشره وحده. تجد التفاصيل داخل برنامج TITAN في صفحة «حول البرنامج» تحت عنوان «المكتبات والخطوط المضمنة»، ومعها كل الإشعارات في ملف THIRD-PARTY-NOTICES.txt.
 
 الاستقلالية والتواصل
 TITAN Benchmark برنامج مستقل من Abdullah Islam Gaber، ولا يرتبط بشركات Intel أو AMD أو NVIDIA أو Microsoft. أسماء الشركات والمنتجات ملك لأصحابها. للأسئلة أو طلب الإذن، اكتب إلى abdullaheslamfirebase@gmail.com.
@@ -68,7 +68,7 @@ TITAN سب کے لیے مفت ہے، گھر پر بھی اور کام پر بھ�
 آپ TITAN کی اصل فائل مفت اور بغیر تبدیلی کے دوسروں کو دے سکتے ہیں۔ مصنف کی تحریری اجازت کے بغیر اسے بیچنا، کرائے پر دینا یا اس کی تبدیل شدہ کاپی شائع کرنا منع ہے۔
 
 بھاری ٹیسٹ
-بھاری ٹیسٹ کمپیوٹر کو آخری حد تک چلاتے ہیں۔ وہ رک سکتا ہے، بند ہو سکتا ہے یا دوبارہ شروع ہو سکتا ہے، سسٹم دوسرے پروگرام بند کر سکتا ہے، اور غیر محفوظ کام ضائع ہو سکتا ہے۔ جس کمپیوٹر میں چھپی ہوئی خرابی ہو یا جس کی کولنگ کمزور ہو، اسے نقصان پہنچ سکتا ہے۔ کچھ ٹیسٹ ڈرائیو پر ایک عارضی فائل بھی لکھتے ہیں۔ لکھنے سے SSD کی عمر کا تھوڑا سا حصہ خرچ ہوتا ہے۔ پہلے اپنا کام محفوظ کریں اور اہم فائلوں کی کاپی بنا لیں۔ TITAN صرف اس کمپیوٹر پر چلائیں جو آپ کا ہو یا جسے استعمال کرنے کی آپ کو اجازت ہو۔ اسے سرور، طبی آلے یا کسی ایسے کمپیوٹر پر نہ چلائیں جس پر لوگ انحصار کرتے ہوں۔
+بھاری ٹیسٹ کمپیوٹر کو آخری حد تک چلاتے ہیں۔ وہ رک سکتا ہے، بند ہو سکتا ہے یا دوبارہ شروع ہو سکتا ہے، سسٹم دوسرے پروگرام بند کر سکتا ہے، اور غیر محفوظ کام ضائع ہو سکتا ہے۔ جس کمپیوٹر میں چھپی ہوئی خرابی ہو یا جس کی کولنگ کمزور ہو، اسے نقصان پہنچ سکتا ہے۔ کچھ ٹیسٹ ڈرائیو پر ایک عارضی فائل بھی لکھتے ہیں۔ لکھنے سے SSD کی عمر کا تھوڑا سا حصہ خرچ ہوتا ہے۔ بیٹری کے ٹیسٹ سے بیٹری کی عمر کا تھوڑا سا حصہ خرچ ہوتا ہے، اور کمزور یا خراب بیٹری کو نقصان پہنچ سکتا ہے۔ پہلے اپنا کام محفوظ کریں اور اہم فائلوں کی کاپی بنا لیں۔ TITAN صرف اس کمپیوٹر پر چلائیں جو آپ کا ہو یا جسے استعمال کرنے کی آپ کو اجازت ہو۔ اسے سرور، طبی آلے یا کسی ایسے کمپیوٹر پر نہ چلائیں جس پر لوگ انحصار کرتے ہوں۔
 
 آپ کی ذمہ داری
 TITAN مفت ہے اور بغیر ضمانت کے دیا جاتا ہے۔ آپ اسے اپنی ذمہ داری پر استعمال کرتے ہیں۔ مصنف نقصان یا ڈیٹا ضائع ہونے کا ذمہ دار نہیں۔ یہ بات جان بوجھ کر کیے گئے عمل، سنگین غفلت، لوگوں کو چوٹ لگنے یا ایسی کسی بھی صورت پر لاگو نہیں ہوتی جس میں قانون ذمہ داری ختم کرنے کی اجازت نہیں دیتا۔ آپ کے قانونی حقوق برقرار رہتے ہیں۔
@@ -80,7 +80,7 @@ TITAN مفت ہے اور بغیر ضمانت کے دیا جاتا ہے۔ آپ ا
 TITAN اس کمپیوٹر کی معلومات پڑھتا ہے، جیسے اس کے پرزے، بوجھ، بیٹری، ڈسک کی حالت، چلتے ہوئے پروگرام اور سسٹم کی درج کی ہوئی خرابیاں۔ وہ انہیں صرف اسی کمپیوٹر پر استعمال کرتا ہے اور کچھ نہیں بھیجتا۔ نتائج اور ترتیبات یہیں رہتے ہیں جب تک آپ انہیں حذف نہ کریں۔ جو رپورٹ یا تصویر آپ محفوظ کر کے دوسروں کو دیں، اس میں کمپیوٹر کی قسم اور نتیجہ نظر آتا ہے۔ رپورٹ میں ناپی ہوئی قدریں بھی ہو سکتی ہیں، جیسے ڈسک اور بیٹری کی حالت۔
 
 شامل لائبریریاں اور فونٹس
-TITAN کے Linux ورژن میں دوسرے مصنفین کی آزاد لائبریریاں اور فونٹس شامل ہیں۔ ان کے اپنے لائسنس ہیں۔ یہ TITAN پروگرام کے اندر صفحہ ”پروگرام کے بارے میں“ پر عنوان ”شامل لائبریریاں اور فونٹس“ کے نیچے، اور تمام نوٹسز کے ساتھ فائل THIRD-PARTY-NOTICES.txt میں موجود ہیں۔
+TITAN کے Linux ورژن میں دوسرے مصنفین کی آزاد لائبریریاں اور فونٹس شامل ہیں۔ ان کے اپنے لائسنس ہیں۔ عربی متن کے لیے اس میں Thmanyah Publishing and Distribution کا Thmanyah Sans فونٹ بھی شامل ہے۔ اس فونٹ کا اپنا لائسنس ہے اور وہ صرف TITAN کے حصے کے طور پر استعمال ہو سکتا ہے: آپ کو اسے نکالنے یا الگ سے آگے دینے کی اجازت نہیں۔ مزید تفصیل TITAN پروگرام کے اندر صفحہ ”پروگرام کے بارے میں“ پر عنوان ”شامل لائبریریاں اور فونٹس“ کے نیچے، اور تمام نوٹسز کے ساتھ فائل THIRD-PARTY-NOTICES.txt میں موجود ہے۔
 
 آزاد حیثیت اور رابطہ
 TITAN Benchmark، Abdullah Islam Gaber کا ایک آزاد پروگرام ہے۔ اس کا Intel، AMD، NVIDIA یا Microsoft سے کوئی تعلق نہیں۔ کمپنیوں اور مصنوعات کے نام ان کے مالکان کی ملکیت ہیں۔ سوال یا اجازت کے لیے اس پتے پر لکھیں: abdullaheslamfirebase@gmail.com
@@ -96,7 +96,7 @@ Compartir
 Puedes compartir el archivo original de TITAN gratis y sin cambios. No puedes venderlo, alquilarlo ni publicar una copia modificada sin permiso escrito del autor.
 
 Pruebas pesadas
-Las pruebas pesadas llevan el equipo al límite. Puede bloquearse, apagarse o reiniciarse, el sistema puede cerrar otros programas y puedes perder el trabajo no guardado. Un equipo con un fallo oculto o mala refrigeración puede dañarse. Algunas pruebas también escriben un archivo temporal en la unidad. La escritura gasta una pequeña parte de la vida de un SSD. Guarda antes tu trabajo y haz una copia de tus archivos importantes. Usa TITAN solo en un equipo tuyo o que tengas permiso para usar. No lo uses en un servidor, un aparato médico ni en ningún equipo del que dependan otras personas.
+Las pruebas pesadas llevan el equipo al límite. Puede bloquearse, apagarse o reiniciarse, el sistema puede cerrar otros programas y puedes perder el trabajo no guardado. Un equipo con un fallo oculto o mala refrigeración puede dañarse. Algunas pruebas también escriben un archivo temporal en la unidad. La escritura gasta una pequeña parte de la vida de un SSD. La prueba de batería desgasta un poco la batería, y una batería gastada o defectuosa puede dañarse. Guarda antes tu trabajo y haz una copia de tus archivos importantes. Usa TITAN solo en un equipo tuyo o que tengas permiso para usar. No lo uses en un servidor, un aparato médico ni en ningún equipo del que dependan otras personas.
 
 Tu responsabilidad
 TITAN es gratuito y se ofrece sin garantía. Lo usas bajo tu responsabilidad. El autor no responde de daños ni de pérdida de datos. Esto no se aplica en caso de dolo, negligencia grave, lesiones a personas ni en ningún otro caso en que la ley no permita excluir la responsabilidad. Tus derechos legales no cambian.
@@ -108,7 +108,7 @@ Privacidad
 TITAN lee información de este equipo, como sus componentes, la carga, la batería, el estado del disco, los programas abiertos y los errores registrados por el sistema. Solo la usa en este equipo y no envía nada. Los resultados y los ajustes se quedan aquí hasta que los borres. Un informe o una imagen que guardes y compartas muestra el tipo de equipo y el resultado. Un informe también puede contener valores medidos, como el estado del disco y de la batería.
 
 Bibliotecas y fuentes incluidas
-TITAN para Linux incluye bibliotecas y fuentes libres de otros autores. Tienen sus propias licencias. Puedes leerlas dentro del programa TITAN, en la página «Acerca de», en «Bibliotecas y fuentes incluidas», y con todos los avisos en el archivo THIRD-PARTY-NOTICES.txt.
+TITAN para Linux incluye bibliotecas y fuentes libres de otros autores. Tienen sus propias licencias. Para el texto árabe incluye también la fuente Thmanyah Sans de Thmanyah Publishing and Distribution. Esta fuente tiene su propia licencia y solo puede usarse como parte de TITAN: no puedes extraerla ni distribuirla por separado. Hay más información dentro del programa TITAN, en la página «Acerca de», en «Bibliotecas y fuentes incluidas», y con todos los avisos en el archivo THIRD-PARTY-NOTICES.txt.
 
 Independencia y contacto
 TITAN Benchmark es un programa independiente de Abdullah Islam Gaber. No está vinculado a Intel, AMD, NVIDIA ni Microsoft. Los nombres de empresas y productos pertenecen a sus propietarios. Para preguntas o permisos, escribe a abdullaheslamfirebase@gmail.com.
@@ -124,7 +124,7 @@ Partage
 Vous pouvez partager le fichier original de TITAN gratuitement et sans modification. Il est interdit de le vendre, de le louer ou de publier une copie modifiée sans l'autorisation écrite de l'auteur.
 
 Tests lourds
-Les tests lourds poussent l'ordinateur à sa limite. Il peut se figer, s'éteindre ou redémarrer, le système peut fermer d'autres programmes et le travail non enregistré peut être perdu. Un ordinateur qui a un défaut caché ou un mauvais refroidissement peut être endommagé. Certains tests écrivent aussi un fichier temporaire sur le disque. L'écriture use une petite partie de la durée de vie d'un SSD. Enregistrez d'abord votre travail et sauvegardez vos fichiers importants. Utilisez TITAN uniquement sur un ordinateur qui vous appartient ou que vous avez le droit d'utiliser. Ne l'utilisez pas sur un serveur, un appareil médical ou un ordinateur dont d'autres personnes dépendent.
+Les tests lourds poussent l'ordinateur à sa limite. Il peut se figer, s'éteindre ou redémarrer, le système peut fermer d'autres programmes et le travail non enregistré peut être perdu. Un ordinateur qui a un défaut caché ou un mauvais refroidissement peut être endommagé. Certains tests écrivent aussi un fichier temporaire sur le disque. L'écriture use une petite partie de la durée de vie d'un SSD. Le test de la batterie use un peu la batterie, et une batterie usée ou défectueuse peut être endommagée. Enregistrez d'abord votre travail et sauvegardez vos fichiers importants. Utilisez TITAN uniquement sur un ordinateur qui vous appartient ou que vous avez le droit d'utiliser. Ne l'utilisez pas sur un serveur, un appareil médical ou un ordinateur dont d'autres personnes dépendent.
 
 Votre responsabilité
 TITAN est gratuit et fourni sans garantie. Vous l'utilisez à vos risques. L'auteur n'est pas responsable des dommages ou des pertes de données. Cela ne s'applique pas en cas de faute intentionnelle, de faute lourde, de blessure de personnes, ni dans les autres cas où la loi interdit d'exclure la responsabilité. Vos droits légaux restent inchangés.
@@ -136,7 +136,7 @@ Confidentialité
 TITAN lit des informations sur cet ordinateur, comme ses composants, sa charge, la batterie, l'état du disque, les programmes ouverts et les erreurs enregistrées par le système. Il les utilise uniquement sur cet ordinateur et n'envoie rien. Les résultats et les réglages restent ici jusqu'à ce que vous les supprimiez. Un rapport ou une image que vous enregistrez et partagez montre le type d'ordinateur et le résultat. Un rapport peut aussi contenir des valeurs mesurées, comme l'état du disque et de la batterie.
 
 Bibliothèques et polices incluses
-TITAN pour Linux contient des bibliothèques et polices libres d'autres auteurs. Elles ont leurs propres licences. Vous pouvez les lire dans le programme TITAN, à la page « À propos », sous « Bibliothèques et polices incluses », et avec tous les avis dans le fichier THIRD-PARTY-NOTICES.txt.
+TITAN pour Linux contient des bibliothèques et polices libres d'autres auteurs. Elles ont leurs propres licences. Pour le texte arabe, il contient aussi la police Thmanyah Sans de Thmanyah Publishing and Distribution. Cette police a sa propre licence et ne peut être utilisée que comme partie de TITAN : vous n'avez pas le droit de l'extraire ni de la transmettre seule. Vous trouverez plus de détails dans le programme TITAN, à la page « À propos », sous « Bibliothèques et polices incluses », et avec tous les avis dans le fichier THIRD-PARTY-NOTICES.txt.
 
 Indépendance et contact
 TITAN Benchmark est un programme indépendant d'Abdullah Islam Gaber. Il n'est pas lié à Intel, AMD, NVIDIA ou Microsoft. Les noms de sociétés et de produits appartiennent à leurs propriétaires. Pour une question ou une autorisation, écrivez à abdullaheslamfirebase@gmail.com.
@@ -152,7 +152,7 @@ Weitergabe
 Sie dürfen die Originaldatei von TITAN kostenlos und unverändert weitergeben. Ohne schriftliche Erlaubnis des Autors dürfen Sie sie nicht verkaufen, vermieten oder verändert veröffentlichen.
 
 Schwere Tests
-Schwere Tests belasten den Computer bis ans Limit. Er kann einfrieren, ausgehen oder neu starten, das System kann andere Programme schließen, und nicht gespeicherte Arbeit kann verloren gehen. Ein Computer mit einem versteckten Defekt oder schwacher Kühlung kann beschädigt werden. Einige Tests schreiben auch eine temporäre Datei auf das Laufwerk. Das Schreiben verbraucht einen kleinen Teil der Lebensdauer einer SSD. Speichern Sie vorher Ihre Arbeit und sichern Sie wichtige Dateien. Nutzen Sie TITAN nur auf einem Computer, der Ihnen gehört oder den Sie benutzen dürfen. Nutzen Sie es nicht auf einem Server, einem medizinischen Gerät oder einem Computer, auf den andere Menschen angewiesen sind.
+Schwere Tests belasten den Computer bis ans Limit. Er kann einfrieren, ausgehen oder neu starten, das System kann andere Programme schließen, und nicht gespeicherte Arbeit kann verloren gehen. Ein Computer mit einem versteckten Defekt oder schwacher Kühlung kann beschädigt werden. Einige Tests schreiben auch eine temporäre Datei auf das Laufwerk. Das Schreiben verbraucht einen kleinen Teil der Lebensdauer einer SSD. Der Akkutest nutzt den Akku ein wenig ab, und ein verschlissener oder defekter Akku kann Schaden nehmen. Speichern Sie vorher Ihre Arbeit und sichern Sie wichtige Dateien. Nutzen Sie TITAN nur auf einem Computer, der Ihnen gehört oder den Sie benutzen dürfen. Nutzen Sie es nicht auf einem Server, einem medizinischen Gerät oder einem Computer, auf den andere Menschen angewiesen sind.
 
 Ihre Verantwortung
 TITAN ist kostenlos und wird ohne Garantie angeboten. Sie nutzen es auf eigenes Risiko. Der Autor haftet nicht für Schäden oder Datenverlust. Das gilt nicht bei Vorsatz, grober Fahrlässigkeit, Verletzung von Personen und in allen anderen Fällen, in denen das Gesetz einen Haftungsausschluss nicht erlaubt. Ihre gesetzlichen Rechte bleiben unberührt.
@@ -164,7 +164,7 @@ Datenschutz
 TITAN liest Informationen über diesen Computer, zum Beispiel Bauteile, Auslastung, Akku, Zustand der Laufwerke, laufende Programme und vom System aufgezeichnete Fehler. Es nutzt sie nur auf diesem Computer und sendet nichts. Ergebnisse und Einstellungen bleiben hier, bis Sie sie löschen. Ein Bericht oder Bild, das Sie speichern und weitergeben, zeigt den Computertyp und das Ergebnis. Ein Bericht kann auch Messwerte enthalten, zum Beispiel den Zustand von Laufwerk und Akku.
 
 Enthaltene Bibliotheken und Schriften
-TITAN für Linux enthält freie Bibliotheken und Schriften anderer Autoren. Dafür gelten eigene Lizenzen. Sie stehen im Programm TITAN auf der Seite „Info“ unter „Enthaltene Bibliotheken und Schriften“ und mit allen Hinweisen in der Datei THIRD-PARTY-NOTICES.txt.
+TITAN für Linux enthält freie Bibliotheken und Schriften anderer Autoren. Dafür gelten eigene Lizenzen. Für arabischen Text enthält es auch die Schrift Thmanyah Sans von Thmanyah Publishing and Distribution. Diese Schrift hat eine eigene Lizenz und darf nur als Teil von TITAN genutzt werden: Sie dürfen sie nicht herauslösen und nicht einzeln weitergeben. Mehr dazu finden Sie im Programm TITAN auf der Seite „Info“ unter „Enthaltene Bibliotheken und Schriften“ und mit allen Hinweisen in der Datei THIRD-PARTY-NOTICES.txt.
 
 Unabhängigkeit und Kontakt
 TITAN Benchmark ist ein unabhängiges Programm von Abdullah Islam Gaber. Es steht in keiner Verbindung zu Intel, AMD, NVIDIA oder Microsoft. Firmen- und Produktnamen gehören ihren Inhabern. Für Fragen oder eine Erlaubnis schreiben Sie an abdullaheslamfirebase@gmail.com.
@@ -235,5 +235,20 @@ PERMISSION & CONDITIONS Permission is hereby granted, free of charge, to any per
 TERMINATION This license becomes null and void if any of the above conditions are not met.
 
 DISCLAIMER THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE FONT SOFTWARE.
+
+Thmanyah Sans (font, used for Arabic text)
+Copyright (c) 2026, Thmanyah Publishing and Distribution
+https://font.thmanyah.com
+
+This font is NOT covered by the MIT License, the SIL Open Font License or any other license in this file. It is used under the
+Thmanyah Font License, which allows the font to be embedded in software
+products as part of a compiled, packaged or obfuscated product.
+
+The font is only a part of TITAN. You may not extract it from TITAN, use it
+separately or pass it on as a font file. Anyone who wants to use the font can
+get it, with its license, only from the official website above.
+
+"Thmanyah" is a name and brand of Thmanyah Publishing and Distribution, which
+has no part in TITAN and does not sponsor or endorse it.
 
 All notices of these libraries and of the parts inside them: THIRD-PARTY-NOTICES.txt, beside the program or, if TITAN was installed as a package, in /usr/share/doc/titan-benchmark. The command "titan-benchmark --licenses" shows them too.

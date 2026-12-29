@@ -61,6 +61,21 @@ TERMINATION This license becomes null and void if any of the above conditions ar
 
 DISCLAIMER THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE FONT SOFTWARE.
 
+Thmanyah Sans (font, used for Arabic text)
+Copyright (c) 2026, Thmanyah Publishing and Distribution
+https://font.thmanyah.com
+
+This font is NOT covered by the MIT License, the SIL Open Font License or any other license in this file. It is used under the
+Thmanyah Font License, which allows the font to be embedded in software
+products as part of a compiled, packaged or obfuscated product.
+
+The font is only a part of TITAN. You may not extract it from TITAN, use it
+separately or pass it on as a font file. Anyone who wants to use the font can
+get it, with its license, only from the official website above.
+
+"Thmanyah" is a name and brand of Thmanyah Publishing and Distribution, which
+has no part in TITAN and does not sponsor or endorse it.
+
 All notices of these libraries and of the parts inside them: THIRD-PARTY-NOTICES.txt, beside the program or, if TITAN was installed as a package, in /usr/share/doc/titan-benchmark. The command "titan-benchmark --licenses" shows them too.
 
 ======================================================================
